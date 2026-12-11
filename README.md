@@ -1,4 +1,5 @@
 # 🔎 RAG Assistant
+**📊 [Inference optimization study](optim/README.md):** 4-bit quantization gives 1.6× faster generation and 35% less memory with no measurable accuracy loss on an 8 GB M3; includes a prefill vs decode analysis.
 
 [![CI](https://github.com/ganapriyahs/rag-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/ganapriyahs/rag-assistant/actions/workflows/ci.yml)
 

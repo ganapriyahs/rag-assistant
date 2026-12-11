@@ -1,0 +1,16 @@
+{
+  "llama3.2:3b-instruct-q8_0": {
+    "ttft_s": 0.049,
+    "tok_per_s": 26.151,
+    "total_s": 4.925,
+    "memory_gb": 3.95,
+    "gpu_memory_gb": 3.95
+  },
+  "llama3.2:3b-instruct-q4_K_M": {
+    "ttft_s": 0.027,
+    "tok_per_s": 41.875,
+    "total_s": 3.089,
+    "memory_gb": 2.55,
+    "gpu_memory_gb": 2.55
+  }
+}
