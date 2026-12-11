@@ -1,0 +1,15 @@
+{
+  "llama3.2:3b-instruct-q8_0": {
+    "accuracy": 0.9,
+    "correct": 18,
+    "invalid": 0,
+    "total": 20
+  },
+  "llama3.2:3b-instruct-q4_K_M": {
+    "accuracy": 0.9,
+    "correct": 18,
+    "invalid": 0,
+    "total": 20
+  },
+  "agreement": 1.0
+}
